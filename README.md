@@ -169,6 +169,7 @@ Fig. 3: Key strategies for **Model Compression** in VLAs. We illustrate three pr
 | 2025 | arXiv | [SQAP-VLA: A Synergistic Quantization-Aware Pruning Framework for High-Performance Vision-Language-Action Models](https://arxiv.org/abs/2509.09090) | - | [💻](https://github.com/ecdine/SQAP-VLA) |
 | 2026 | ICLR | [QVLA: Not All Channels Are Equal in Vision-Language-Action Model's Quantization](https://arxiv.org/abs/2602.03782) | - | [💻](https://github.com/AutoLab-SAI-SJTU/QVLA) |
 | 2026 | CVPR | [QuantVLA: Scale-Calibrated Post-Training Quantization for Vision-Language-Action Models](https://arxiv.org/abs/2602.20309) | [🌐](https://quantvla.github.io/) | [💻](https://github.com/AIoT-MLSys-Lab/QuantVLA) |
+| 2027 | ICLR | [DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness](https://arxiv.org/abs/2603.07904) | [🌐](https://zhengzihaopku.github.io/DyQ-VLA/) | [💻](https://github.com/zhengzihaoPKU/DyQ-VLA) |
 
 ##### Token Optimization
 | Year | Venue | Paper | Website | Code |
